@@ -101,7 +101,7 @@ Dazu gehören:</p>
 </tr>
 <tr>
 <td nowrap="nowrap" width="200">Ruderclub NARVA-Oberspree e.V.</td>
-<td nowrap="nowrap"><a href="http://www.sgnarva.ag.vu/" rel="noopener noreferrer" target="_blank">www.sgnarva.ag.vu</a> (keine Abteilung der SG NARVA mehr)</td>
+<td nowrap="nowrap"><a href="http://www.sgnarva.ag.vu/" rel="noopener noreferrer" target="_blank">www.sgnarva.ag.vu</a> <span style="font-size: 8pt;">(keine Abteilung der SG NARVA mehr)</span></td>
 </tr>
 <tr>
 <td width="200">Volleyball</td>
@@ -273,7 +273,7 @@ In der BMM Saison 2011/12 spielten die 1. und 2.Mannschaft im Jugendclub Feuerwa
 <h1 align="center"><strong><span style="text-decoration: underline;">Entwicklung der Mitgliederzahl</span></strong><br/>
 <strong><span style="text-decoration: underline;"> der Abt. Schach</span></strong></h1>
 <p align="center">Stichtag ist immer der 01. Januar des Jahres</p>
-<p><a href="https://www.narva-schach.de/wordpress/wp-content/uploads/2024/12/mitglieder2025_b.jpg"><img alt="" class="aligncenter size-full wp-image-13291" decoding="async" height="748" loading="lazy" sizes="auto, (max-width: 1158px) 100vw, 1158px" src="https://www.narva-schach.de/wordpress/wp-content/uploads/2024/12/mitglieder2025_b.jpg" srcset="https://www.narva-schach.de/wordpress/wp-content/uploads/2024/12/mitglieder2025_b.jpg 1158w, https://www.narva-schach.de/wordpress/wp-content/uploads/2024/12/mitglieder2025_b-300x194.jpg 300w, https://www.narva-schach.de/wordpress/wp-content/uploads/2024/12/mitglieder2025_b-1024x661.jpg 1024w, https://www.narva-schach.de/wordpress/wp-content/uploads/2024/12/mitglieder2025_b-768x496.jpg 768w" width="1158"/></a></p>
+<p align="center"><a href="https://www.narva-schach.de/wordpress/wp-content/uploads/2026/11/f2acd33a-07fe-4939-9ae2-3899bfcc3ef5.jpg"><img alt="" class="aligncenter size-full wp-image-15378" decoding="async" height="750" loading="lazy" sizes="auto, (max-width: 1161px) 100vw, 1161px" src="https://www.narva-schach.de/wordpress/wp-content/uploads/2026/11/f2acd33a-07fe-4939-9ae2-3899bfcc3ef5.jpg" srcset="https://www.narva-schach.de/wordpress/wp-content/uploads/2026/11/f2acd33a-07fe-4939-9ae2-3899bfcc3ef5.jpg 1161w, https://www.narva-schach.de/wordpress/wp-content/uploads/2026/11/f2acd33a-07fe-4939-9ae2-3899bfcc3ef5-300x194.jpg 300w, https://www.narva-schach.de/wordpress/wp-content/uploads/2026/11/f2acd33a-07fe-4939-9ae2-3899bfcc3ef5-1024x661.jpg 1024w, https://www.narva-schach.de/wordpress/wp-content/uploads/2026/11/f2acd33a-07fe-4939-9ae2-3899bfcc3ef5-768x496.jpg 768w" width="1161"/></a></p>
 </div><!-- .entry-content -->
 </div> #post-179 
 <div id="comments">

@@ -23,9 +23,9 @@ parent_title: Termine
 </thead>
 <tbody>
 <tr style="height: 24px;">
-<td style="height: 24px;"><a href="https://www.dsam-cup.de/bad_wildungen/" rel="noopener" target="_blank">DSAM Bad Wildungen</a></td>
-<td style="height: 24px;">19.11.-22.11.2026</td>
-<td style="height: 24px;"></td>
+<td style="height: 24px;"><a href="https://www.schachjugend-in-berlin.de/wp-content/uploads/2026/10/Jugendherbstopen.pdf" rel="noopener" target="_blank">Jugendherbstopen U13</a></td>
+<td style="height: 24px;">28.11.-29.11.2026</td>
+<td style="height: 24px;">Franz</td>
 </tr>
 <tr style="height: 24px;">
 <td style="height: 24px;"><a href="https://www.dsam-cup.de/bonn/" rel="noopener" target="_blank">DSAM Bonn</a></td>
