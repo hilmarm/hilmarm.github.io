@@ -291,6 +291,7 @@ Danach gab es in unregelmäßigen Abständen weitere Turniere, etwa 20. Im letzt
 Das 30 jährige Jubiläum 2011 bot sich da natürlich gut an, das Turnier wieder zu beleben. Nun musste nur noch ein Veranstaltungsraum und Mitstreiter gefunden werden. Mitstreiter fanden sich schnell, auch in seinem neuen Verein NARVA war das Interesse geweckt worden. Die Suche nach einem Raum konnte auch erfolgreich abgeschlossen werden, im Seniorenheim „Haus Jahreszeiten“ wurde 2011 gespielt. Turniersieger wurde GM Sergej Kalinitschew.</p>
 <p>Von <strong>2014</strong> bis <strong>2019</strong> fand das Turnier dann jährlich im „Rudi“ Nachbarschaftszentrum unter der Leitung vom SG NARVA Schach Vorsitzenden Thomas Mothes statt.</p>
 <p><strong>2023</strong> wurde das Kurt-Richter-Gedenkturnier nach Corona-Pause neu gestartet und fand erstmals in Kooperation mit SSV Rotation Berlin e.V. im Rathaus Mitte statt.</p>
+<p><strong>2026</strong> haben der SSV Rotation und TSG Oberschöneweide das Turnier im Rathaus Mitte ausgetragen.</p>
 <p><strong>2016 wurde Gerhard zum Ehrenpräsidenten des Berliner Schachverbandes ernannt!!</strong></p>
 </div><!-- .entry-content -->
 </div> #post-243 
