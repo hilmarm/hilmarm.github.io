@@ -8,6 +8,60 @@ navs:
 <div class="nav-previous"><a href="https://www.narva-schach.de/wordpress/news-2/page/2/"><span class="meta-nav">←</span> Ältere Beiträge</a></div>
 <div class="nav-next"></div>
 </div> #nav-above 
+<div class="post-15441 post type-post status-publish format-standard hentry category-interne-turniere" id="post-15441">
+<h2 class="entry-title"><a href="https://www.narva-schach.de/wordpress/2026/12/18/interne-turniere-2027/" rel="bookmark">Interne Turniere 2027</a></h2>
+<div class="entry-meta">
+<span class="meta-prep meta-prep-author">Publiziert am</span> <a href="https://www.narva-schach.de/wordpress/2026/12/18/interne-turniere-2027/" rel="bookmark" title="13:00"><span class="entry-date">18. Dezember 2026</span></a> <span class="meta-sep">von</span> <span class="author vcard"><a class="url fn n" href="https://www.narva-schach.de/wordpress/author/narva-webmaster/" title="Alle Beiträge von Thomas Mothes (Vorsitzender) anzeigen">Thomas Mothes (Vorsitzender)</a></span> </div><!-- .entry-meta -->
+<div class="entry-content">
+<p>Wer sich für Abteilungsmeisterschaft und/oder Pokal anmelden möchte, kann das direkt über Jonatan machen oder hier über das Formular:</p>
+<div class="wpcf7 no-js" data-wpcf7-id="9811" dir="ltr" id="wpcf7-f9811-p15441-o1" lang="de-DE">
+<div class="screen-reader-response"><p aria-atomic="true" aria-live="polite" role="status"></p> <ul></ul></div>
+<form action="/wordpress/news-2/#wpcf7-f9811-p15441-o1" aria-label="Kontaktformular" class="wpcf7-form init" data-status="init" method="post" novalidate="novalidate">
+<fieldset class="hidden-fields-container"><input name="_wpcf7" type="hidden" value="9811"/><input name="_wpcf7_version" type="hidden" value="6.1.7"/><input name="_wpcf7_locale" type="hidden" value="de_DE"/><input name="_wpcf7_unit_tag" type="hidden" value="wpcf7-f9811-p15441-o1"/><input name="_wpcf7_container_post" type="hidden" value="15441"/><input name="_wpcf7_posted_data_hash" type="hidden" value=""/>
+</fieldset>
+<p><label> Dein Name<br/>
+<span class="wpcf7-form-control-wrap" data-name="your-name"><input aria-invalid="false" aria-required="true" class="wpcf7-form-control wpcf7-text wpcf7-validates-as-required" maxlength="400" name="your-name" size="40" type="text" value=""/></span> </label>
+</p>
+<p>Abteilungsmeisterschaft: <span class="wpcf7-form-control-wrap" data-name="Abteilung"><span class="wpcf7-form-control wpcf7-radio"><span class="wpcf7-list-item first"><label><input name="Abteilung" type="radio" value="Ja"/><span class="wpcf7-list-item-label">Ja</span></label></span><span class="wpcf7-list-item last"><label><input name="Abteilung" type="radio" value="Nein"/><span class="wpcf7-list-item-label">Nein</span></label></span></span></span><br/>
+Pokal: <span class="wpcf7-form-control-wrap" data-name="Pokal"><span class="wpcf7-form-control wpcf7-radio"><span class="wpcf7-list-item first"><label><input name="Pokal" type="radio" value="Ja"/><span class="wpcf7-list-item-label">Ja</span></label></span><span class="wpcf7-list-item last"><label><input name="Pokal" type="radio" value="Nein"/><span class="wpcf7-list-item-label">Nein</span></label></span></span></span>
+</p>
+<p><label> Kommentar<br/>
+<span class="wpcf7-form-control-wrap" data-name="Kommentar"><input aria-invalid="false" class="wpcf7-form-control wpcf7-text" maxlength="400" name="Kommentar" size="40" type="text" value=""/></span> </label>
+</p>
+<p><input class="wpcf7-form-control wpcf7-submit has-spinner" type="submit" value="Senden"/>
+</p><div aria-hidden="true" class="wpcf7-response-output"></div>
+</form>
+</div>
+<p>Terminplan und Ausschreibungen folgen.</p>
+<p><strong>Bei Abteilung und Pokal gibt es eine neue Bedenkzeit! 90min + 30sek/Zug</strong></p>
+</div><!-- .entry-content -->
+<div class="entry-utility">
+<span class="cat-links">
+<span class="entry-utility-prep entry-utility-prep-cat-links">Veröffentlicht unter</span> <a href="https://www.narva-schach.de/wordpress/category/interne-turniere/" rel="category tag">Interne Turniere</a> </span>
+<span class="meta-sep">|</span>
+<span class="comments-link"><a href="https://www.narva-schach.de/wordpress/2026/12/18/interne-turniere-2027/#respond">Schreib einen Kommentar</a></span>
+</div><!-- .entry-utility -->
+</div> #post-15441 
+<div class="post-15436 post type-post status-publish format-standard hentry category-jugend" id="post-15436">
+<h2 class="entry-title"><a href="https://www.narva-schach.de/wordpress/2026/12/18/jugendherbstopen-u13-mit-franz/" rel="bookmark">Jugendherbstopen U13 mit Franz</a></h2>
+<div class="entry-meta">
+<span class="meta-prep meta-prep-author">Publiziert am</span> <a href="https://www.narva-schach.de/wordpress/2026/12/18/jugendherbstopen-u13-mit-franz/" rel="bookmark" title="12:52"><span class="entry-date">18. Dezember 2026</span></a> <span class="meta-sep">von</span> <span class="author vcard"><a class="url fn n" href="https://www.narva-schach.de/wordpress/author/narva-webmaster/" title="Alle Beiträge von Thomas Mothes (Vorsitzender) anzeigen">Thomas Mothes (Vorsitzender)</a></span> </div><!-- .entry-meta -->
+<div class="entry-content">
+<p>Ende November fand im Andreas-Gymnasium das <strong>Jugendherbstopen</strong> statt. In der <strong>Altersklasse U13</strong> war von NARVA <strong>Franz</strong> mit dabei. Seit vielen Jahren die erste NARVA Teilnahme an einem Jugendturnier!<br/>
+Insgesamt waren hier 50 Teilnehmer am Start, davon rund die Hälfte schon mit Wertungszahl. Franz spielte ein gutes Turnier, gewann 3 Partien, davon 2 gegen Gegner mit DWZ und belegte so mit 3 Punkten aus 5 Runden Platz 23.</p>
+<p>Seine erste DWZ wird er aber erst nach seiner Teilnahme an der DSAM in Berlin bekommen, noch hat er nicht genug Partien gegen Spieler mit Wertung.</p>
+<p>In der BMM steht Franz in der 3.Mannschaft aktuell bei 3 aus 4!!</p>
+<p>Das Bauerndiplom hat Franz auch erfolgreich absolviert!</p>
+<p><strong>Glückwunsch und weiter so!</strong></p>
+<p><a href="https://www.narva-schach.de/wordpress/wp-content/uploads/2026/12/Screenshot_20261216_202944_Chrome.jpg"><img alt="" class="aligncenter size-full wp-image-15435" decoding="async" height="1009" sizes="(max-width: 1079px) 100vw, 1079px" src="https://www.narva-schach.de/wordpress/wp-content/uploads/2026/12/Screenshot_20261216_202944_Chrome.jpg" srcset="https://www.narva-schach.de/wordpress/wp-content/uploads/2026/12/Screenshot_20261216_202944_Chrome.jpg 1079w, https://www.narva-schach.de/wordpress/wp-content/uploads/2026/12/Screenshot_20261216_202944_Chrome-300x281.jpg 300w, https://www.narva-schach.de/wordpress/wp-content/uploads/2026/12/Screenshot_20261216_202944_Chrome-1024x958.jpg 1024w, https://www.narva-schach.de/wordpress/wp-content/uploads/2026/12/Screenshot_20261216_202944_Chrome-768x718.jpg 768w" width="1079"/></a></p>
+</div><!-- .entry-content -->
+<div class="entry-utility">
+<span class="cat-links">
+<span class="entry-utility-prep entry-utility-prep-cat-links">Veröffentlicht unter</span> <a href="https://www.narva-schach.de/wordpress/category/jugend/" rel="category tag">Jugend</a> </span>
+<span class="meta-sep">|</span>
+<span class="comments-link"><a href="https://www.narva-schach.de/wordpress/2026/12/18/jugendherbstopen-u13-mit-franz/#respond">Schreib einen Kommentar</a></span>
+</div><!-- .entry-utility -->
+</div> #post-15436 
 <div class="post-15422 post type-post status-publish format-standard hentry category-openberichte" id="post-15422">
 <h2 class="entry-title"><a href="https://www.narva-schach.de/wordpress/2026/12/15/platz-3-beim-fredersdorfer-weihnachtsblitz/" rel="bookmark">Platz 3 beim Fredersdorfer Weihnachtsblitz!</a></h2>
 <div class="entry-meta">
@@ -23,7 +77,7 @@ navs:
 <p><strong>Glückwunsch an die 4 Jungs, ganz stark!!</strong> Nur einen Punkt hinter dem Sieger und nur gegen den Sieger verloren.</p>
 <p>Für die anderen Glühlampen wurde es Platz 6, mit einer ausgeglichenen Punktebilanz.</p>
 <p>Im nächsten Jahr gibt es dann die 50. Auflage des Turniers!</p>
-<p><a href="https://www.narva-schach.de/wordpress/wp-content/uploads/2026/12/Screenshot_20261212_224440_Chrome.jpg"><img alt="" class="aligncenter size-full wp-image-15397" decoding="async" height="779" sizes="(max-width: 1307px) 100vw, 1307px" src="https://www.narva-schach.de/wordpress/wp-content/uploads/2026/12/Screenshot_20261212_224440_Chrome.jpg" srcset="https://www.narva-schach.de/wordpress/wp-content/uploads/2026/12/Screenshot_20261212_224440_Chrome.jpg 1307w, https://www.narva-schach.de/wordpress/wp-content/uploads/2026/12/Screenshot_20261212_224440_Chrome-300x179.jpg 300w, https://www.narva-schach.de/wordpress/wp-content/uploads/2026/12/Screenshot_20261212_224440_Chrome-1024x610.jpg 1024w, https://www.narva-schach.de/wordpress/wp-content/uploads/2026/12/Screenshot_20261212_224440_Chrome-768x458.jpg 768w" width="1307"/></a></p>
+<p><a href="https://www.narva-schach.de/wordpress/wp-content/uploads/2026/12/Screenshot_20261212_224440_Chrome.jpg"><img alt="" class="aligncenter size-full wp-image-15397" decoding="async" height="779" loading="lazy" sizes="auto, (max-width: 1307px) 100vw, 1307px" src="https://www.narva-schach.de/wordpress/wp-content/uploads/2026/12/Screenshot_20261212_224440_Chrome.jpg" srcset="https://www.narva-schach.de/wordpress/wp-content/uploads/2026/12/Screenshot_20261212_224440_Chrome.jpg 1307w, https://www.narva-schach.de/wordpress/wp-content/uploads/2026/12/Screenshot_20261212_224440_Chrome-300x179.jpg 300w, https://www.narva-schach.de/wordpress/wp-content/uploads/2026/12/Screenshot_20261212_224440_Chrome-1024x610.jpg 1024w, https://www.narva-schach.de/wordpress/wp-content/uploads/2026/12/Screenshot_20261212_224440_Chrome-768x458.jpg 768w" width="1307"/></a></p>
 <p>Mehr Fotos:<br/>
 <a class="more-link" href="https://www.narva-schach.de/wordpress/2026/12/15/platz-3-beim-fredersdorfer-weihnachtsblitz/#more-15422">Weiterlesen <span class="meta-nav">→</span></a></p>
 </div><!-- .entry-content -->
@@ -390,41 +444,6 @@ Als „Turniervater“ war <strong>Gerhard</strong> natürlich vor Ort!</p>
 <span class="comments-link"><a href="https://www.narva-schach.de/wordpress/2026/09/17/24-kurt-richter-gedenkturnier-2026/#respond">Schreib einen Kommentar</a></span>
 </div><!-- .entry-utility -->
 </div> #post-15149 
-<div class="post-15130 post type-post status-publish format-standard hentry category-interne-turniere" id="post-15130">
-<h2 class="entry-title"><a href="https://www.narva-schach.de/wordpress/2026/09/11/schnellschachmeister-steht-fest/" rel="bookmark">Schnellschachmeister steht fest!</a></h2>
-<div class="entry-meta">
-<span class="meta-prep meta-prep-author">Publiziert am</span> <a href="https://www.narva-schach.de/wordpress/2026/09/11/schnellschachmeister-steht-fest/" rel="bookmark" title="9:43"><span class="entry-date">11. September 2026</span></a> <span class="meta-sep">von</span> <span class="author vcard"><a class="url fn n" href="https://www.narva-schach.de/wordpress/author/narva-webmaster/" title="Alle Beiträge von Thomas Mothes (Vorsitzender) anzeigen">Thomas Mothes (Vorsitzender)</a></span> </div><!-- .entry-meta -->
-<div class="entry-content">
-<p>Gestern stand die 4. Runde im <strong>NARVA Schnellschach GP</strong> an und <strong>Tomas Segerberg</strong> reichte ein 2. Platz um sich bereits den Titel 2026 zu sichern, sein 3. Schnellschach Titel!</p>
-<p>Insgesamt fanden sich 12 Teilnehmer zum Turnier ein. Sieger wurde <strong>Bernd</strong> mit 4,5 Punkten aus 5 Runden, er gab nur den halben an Tomas ab. Bei Tomas kam noch ein Remis gegen <strong>Ekkehard</strong> dazu und kam so auf 4 Punkte. Ekkehard führt dann eine Gruppe mit 3 Punkten auf Platz 3 an.</p>
-<p>Die letzte Runde Schnellschach in diesem Jahr ist geplant am 12.11.26, hier haben wir aber auch ein BFL-Heimspiel. Aktuell läuft noch die Planung, was von beiden verschoben wird.</p>
-<p><a href="https://www.narva-schach.de/wordpress/turniere/schnellschach/">Ergebnisse</a><br/>
-<a href="https://www.narva-schach.de/wordpress/chronik/">Chronik der Meister</a></p>
-<div class="wp-caption aligncenter" id="attachment_15133" style="width: 285px"><a href="https://www.narva-schach.de/wordpress/wp-content/uploads/2026/09/20260910_210705-scaled.jpg"><img alt="" aria-describedby="caption-attachment-15133" class="wp-image-15133 size-medium" decoding="async" height="300" loading="lazy" sizes="auto, (max-width: 275px) 100vw, 275px" src="https://www.narva-schach.de/wordpress/wp-content/uploads/2026/09/20260910_210705-275x300.jpg" srcset="https://www.narva-schach.de/wordpress/wp-content/uploads/2026/09/20260910_210705-275x300.jpg 275w, https://www.narva-schach.de/wordpress/wp-content/uploads/2026/09/20260910_210705-938x1024.jpg 938w, https://www.narva-schach.de/wordpress/wp-content/uploads/2026/09/20260910_210705-768x838.jpg 768w, https://www.narva-schach.de/wordpress/wp-content/uploads/2026/09/20260910_210705-1407x1536.jpg 1407w, https://www.narva-schach.de/wordpress/wp-content/uploads/2026/09/20260910_210705-1876x2048.jpg 1876w" width="275"/></a><p class="wp-caption-text" id="caption-attachment-15133">Schnellschachmeister 2026 – Tomas Segerberg</p></div>
-<p><a href="https://www.narva-schach.de/wordpress/wp-content/uploads/2026/09/20260910_202417-scaled.jpg"><img alt="" class="size-medium wp-image-15132 alignnone" decoding="async" height="249" loading="lazy" sizes="auto, (max-width: 300px) 100vw, 300px" src="https://www.narva-schach.de/wordpress/wp-content/uploads/2026/09/20260910_202417-300x249.jpg" srcset="https://www.narva-schach.de/wordpress/wp-content/uploads/2026/09/20260910_202417-300x249.jpg 300w, https://www.narva-schach.de/wordpress/wp-content/uploads/2026/09/20260910_202417-1024x851.jpg 1024w, https://www.narva-schach.de/wordpress/wp-content/uploads/2026/09/20260910_202417-768x638.jpg 768w, https://www.narva-schach.de/wordpress/wp-content/uploads/2026/09/20260910_202417-1536x1277.jpg 1536w, https://www.narva-schach.de/wordpress/wp-content/uploads/2026/09/20260910_202417-2048x1702.jpg 2048w" width="300"/></a> <a href="https://www.narva-schach.de/wordpress/wp-content/uploads/2026/09/20260910_210714.jpg"><img alt="" class="size-medium wp-image-15134 alignnone" decoding="async" height="300" loading="lazy" sizes="auto, (max-width: 294px) 100vw, 294px" src="https://www.narva-schach.de/wordpress/wp-content/uploads/2026/09/20260910_210714-294x300.jpg" srcset="https://www.narva-schach.de/wordpress/wp-content/uploads/2026/09/20260910_210714-294x300.jpg 294w, https://www.narva-schach.de/wordpress/wp-content/uploads/2026/09/20260910_210714-1002x1024.jpg 1002w, https://www.narva-schach.de/wordpress/wp-content/uploads/2026/09/20260910_210714-768x785.jpg 768w, https://www.narva-schach.de/wordpress/wp-content/uploads/2026/09/20260910_210714-1503x1536.jpg 1503w, https://www.narva-schach.de/wordpress/wp-content/uploads/2026/09/20260910_210714-2004x2048.jpg 2004w" width="294"/></a></p>
-</div><!-- .entry-content -->
-<div class="entry-utility">
-<span class="cat-links">
-<span class="entry-utility-prep entry-utility-prep-cat-links">Veröffentlicht unter</span> <a href="https://www.narva-schach.de/wordpress/category/interne-turniere/" rel="category tag">Interne Turniere</a> </span>
-<span class="meta-sep">|</span>
-<span class="comments-link"><a href="https://www.narva-schach.de/wordpress/2026/09/11/schnellschachmeister-steht-fest/#respond">Schreib einen Kommentar</a></span>
-</div><!-- .entry-utility -->
-</div> #post-15130 
-<div class="post-15142 post type-post status-publish format-standard hentry category-training" id="post-15142">
-<h2 class="entry-title"><a href="https://www.narva-schach.de/wordpress/2026/09/11/training-mit-grossmeister/" rel="bookmark">Training mit Großmeister</a></h2>
-<div class="entry-meta">
-<span class="meta-prep meta-prep-author">Publiziert am</span> <a href="https://www.narva-schach.de/wordpress/2026/09/11/training-mit-grossmeister/" rel="bookmark" title="7:00"><span class="entry-date">11. September 2026</span></a> <span class="meta-sep">von</span> <span class="author vcard"><a class="url fn n" href="https://www.narva-schach.de/wordpress/author/narva-webmaster/" title="Alle Beiträge von Thomas Mothes (Vorsitzender) anzeigen">Thomas Mothes (Vorsitzender)</a></span> </div><!-- .entry-meta -->
-<div class="entry-content">
-<p>Am Dienstag fand das <strong>Training mit GM Michael Richter</strong> statt. Im Mitgliederbereich unter Training findet ihr eine kurze Zusammenfassung.</p>
-<p><a href="https://www.narva-schach.de/wordpress/wp-content/uploads/2026/09/20260908_202531-scaled.jpg"><img alt="" class="aligncenter size-medium wp-image-15141" decoding="async" height="225" loading="lazy" sizes="auto, (max-width: 300px) 100vw, 300px" src="https://www.narva-schach.de/wordpress/wp-content/uploads/2026/09/20260908_202531-300x225.jpg" srcset="https://www.narva-schach.de/wordpress/wp-content/uploads/2026/09/20260908_202531-300x225.jpg 300w, https://www.narva-schach.de/wordpress/wp-content/uploads/2026/09/20260908_202531-1024x768.jpg 1024w, https://www.narva-schach.de/wordpress/wp-content/uploads/2026/09/20260908_202531-768x576.jpg 768w, https://www.narva-schach.de/wordpress/wp-content/uploads/2026/09/20260908_202531-1536x1152.jpg 1536w, https://www.narva-schach.de/wordpress/wp-content/uploads/2026/09/20260908_202531-2048x1536.jpg 2048w" width="300"/></a></p>
-</div><!-- .entry-content -->
-<div class="entry-utility">
-<span class="cat-links">
-<span class="entry-utility-prep entry-utility-prep-cat-links">Veröffentlicht unter</span> <a href="https://www.narva-schach.de/wordpress/category/training/" rel="category tag">Training</a> </span>
-<span class="meta-sep">|</span>
-<span class="comments-link"><a href="https://www.narva-schach.de/wordpress/2026/09/11/training-mit-grossmeister/#respond">Schreib einen Kommentar</a></span>
-</div><!-- .entry-utility -->
-</div> #post-15142 
 <div class="navigation" id="nav-below">
 <div class="nav-previous"><a href="https://www.narva-schach.de/wordpress/news-2/page/2/"><span class="meta-nav">←</span> Ältere Beiträge</a></div>
 <div class="nav-next"></div>
