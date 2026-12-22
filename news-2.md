@@ -32,7 +32,8 @@ Pokal: <span class="wpcf7-form-control-wrap" data-name="Pokal"><span class="wpcf
 </p><div aria-hidden="true" class="wpcf7-response-output"></div>
 </form>
 </div>
-<p>Terminplan und Ausschreibungen folgen.</p>
+<p>Ausschreibungen unter <a href="https://www.narva-schach.de/wordpress/turniere/">Turniere</a> oder auf den Turnierseiten.</p>
+<p>Terminplan folgt.</p>
 <p><strong>Bei Abteilung und Pokal gibt es eine neue Bedenkzeit! 90min + 30sek/Zug</strong></p>
 </div><!-- .entry-content -->
 <div class="entry-utility">
