@@ -8,6 +8,20 @@ navs:
 <div class="nav-previous"><a href="https://www.narva-schach.de/wordpress/news-2/page/2/"><span class="meta-nav">←</span> Ältere Beiträge</a></div>
 <div class="nav-next"></div>
 </div> #nav-above 
+<div class="post-15456 post type-post status-publish format-standard hentry category-allgemein" id="post-15456">
+<h2 class="entry-title"><a href="https://www.narva-schach.de/wordpress/2026/12/22/weihnachtsgruss-5/" rel="bookmark">Weihnachtsgruß</a></h2>
+<div class="entry-meta">
+<span class="meta-prep meta-prep-author">Publiziert am</span> <a href="https://www.narva-schach.de/wordpress/2026/12/22/weihnachtsgruss-5/" rel="bookmark" title="20:28"><span class="entry-date">22. Dezember 2026</span></a> <span class="meta-sep">von</span> <span class="author vcard"><a class="url fn n" href="https://www.narva-schach.de/wordpress/author/narva-webmaster/" title="Alle Beiträge von Thomas Mothes (Vorsitzender) anzeigen">Thomas Mothes (Vorsitzender)</a></span> </div><!-- .entry-meta -->
+<div class="entry-content">
+<p><a href="https://www.narva-schach.de/wordpress/wp-content/uploads/2026/12/1797768836307.jpg"><img alt="" class="aligncenter size-large wp-image-15458" decoding="async" height="479" sizes="(max-width: 640px) 100vw, 640px" src="https://www.narva-schach.de/wordpress/wp-content/uploads/2026/12/1797768836307-1024x767.jpg" srcset="https://www.narva-schach.de/wordpress/wp-content/uploads/2026/12/1797768836307-1024x767.jpg 1024w, https://www.narva-schach.de/wordpress/wp-content/uploads/2026/12/1797768836307-300x225.jpg 300w, https://www.narva-schach.de/wordpress/wp-content/uploads/2026/12/1797768836307-768x575.jpg 768w, https://www.narva-schach.de/wordpress/wp-content/uploads/2026/12/1797768836307.jpg 1152w" width="640"/></a></p>
+</div><!-- .entry-content -->
+<div class="entry-utility">
+<span class="cat-links">
+<span class="entry-utility-prep entry-utility-prep-cat-links">Veröffentlicht unter</span> <a href="https://www.narva-schach.de/wordpress/category/allgemein/" rel="category tag">Allgemein</a> </span>
+<span class="meta-sep">|</span>
+<span class="comments-link"><a href="https://www.narva-schach.de/wordpress/2026/12/22/weihnachtsgruss-5/#respond">Schreib einen Kommentar</a></span>
+</div><!-- .entry-utility -->
+</div> #post-15456 
 <div class="post-15441 post type-post status-publish format-standard hentry category-interne-turniere" id="post-15441">
 <h2 class="entry-title"><a href="https://www.narva-schach.de/wordpress/2026/12/18/interne-turniere-2027/" rel="bookmark">Interne Turniere 2027</a></h2>
 <div class="entry-meta">
@@ -68,7 +82,7 @@ Insgesamt waren hier 50 Teilnehmer am Start, davon rund die Hälfte schon mit We
 <div class="entry-meta">
 <span class="meta-prep meta-prep-author">Publiziert am</span> <a href="https://www.narva-schach.de/wordpress/2026/12/15/platz-3-beim-fredersdorfer-weihnachtsblitz/" rel="bookmark" title="10:26"><span class="entry-date">15. Dezember 2026</span></a> <span class="meta-sep">von</span> <span class="author vcard"><a class="url fn n" href="https://www.narva-schach.de/wordpress/author/narva-webmaster/" title="Alle Beiträge von Thomas Mothes (Vorsitzender) anzeigen">Thomas Mothes (Vorsitzender)</a></span> </div><!-- .entry-meta -->
 <div class="entry-content">
-<p><a href="https://www.narva-schach.de/wordpress/wp-content/uploads/2026/12/fredersdorf_wbt_2026_platz3.jpg"><img alt="" class="aligncenter size-full wp-image-15423" decoding="async" height="1080" sizes="(max-width: 1440px) 100vw, 1440px" src="https://www.narva-schach.de/wordpress/wp-content/uploads/2026/12/fredersdorf_wbt_2026_platz3.jpg" srcset="https://www.narva-schach.de/wordpress/wp-content/uploads/2026/12/fredersdorf_wbt_2026_platz3.jpg 1440w, https://www.narva-schach.de/wordpress/wp-content/uploads/2026/12/fredersdorf_wbt_2026_platz3-300x225.jpg 300w, https://www.narva-schach.de/wordpress/wp-content/uploads/2026/12/fredersdorf_wbt_2026_platz3-1024x768.jpg 1024w, https://www.narva-schach.de/wordpress/wp-content/uploads/2026/12/fredersdorf_wbt_2026_platz3-768x576.jpg 768w" width="1440"/></a></p>
+<p><a href="https://www.narva-schach.de/wordpress/wp-content/uploads/2026/12/fredersdorf_wbt_2026_platz3.jpg"><img alt="" class="aligncenter size-full wp-image-15423" decoding="async" height="1080" loading="lazy" sizes="auto, (max-width: 1440px) 100vw, 1440px" src="https://www.narva-schach.de/wordpress/wp-content/uploads/2026/12/fredersdorf_wbt_2026_platz3.jpg" srcset="https://www.narva-schach.de/wordpress/wp-content/uploads/2026/12/fredersdorf_wbt_2026_platz3.jpg 1440w, https://www.narva-schach.de/wordpress/wp-content/uploads/2026/12/fredersdorf_wbt_2026_platz3-300x225.jpg 300w, https://www.narva-schach.de/wordpress/wp-content/uploads/2026/12/fredersdorf_wbt_2026_platz3-1024x768.jpg 1024w, https://www.narva-schach.de/wordpress/wp-content/uploads/2026/12/fredersdorf_wbt_2026_platz3-768x576.jpg 768w" width="1440"/></a></p>
 <p><strong>Starkes Turnier von Team NARVA bei der 49. Auflage des Fredersdorfer Mannschafts-Weihnachtsblitz!</strong></p>
 <p>Nachdem uns im letzten Jahr nur der letzte Platz blieb, hatten wir für dieses Jahr wieder ein Mannschaft zusammen, die um die ganz vorderen Plätze mitspielen konnte. Die Zusagen waren so zahlreich, dass <strong>Günter (Danke für die Orga!)</strong> schon aussuchen konnte und wir fast eine 2.Mannschaft hätten stellen können. Am Ende waren wir 6 Spieler, 4 spielten für NARVA, Günter und ich verstärkten die „West-Glühlampen“ vom SV OSRAM.</p>
 <p>Für NARVA gingen <strong>Mert</strong>, <strong>Bernd</strong>, <strong>Rudolf</strong> und <strong>Ekkehard</strong> ins Rennen. Team OSRAM war dann mit <strong>Martin Sebastian</strong> <em><span style="font-size: 8pt;">(OSRAM &amp; Fredersdorf)</span></em>, <strong>Günter</strong> <em><span style="font-size: 8pt;">(OSRAM &amp; NARVA)</span></em>, <strong>mir</strong> <em><span style="font-size: 8pt;">(nur NARVA)</span></em> und <strong>Dr.Herbert Mayer</strong> <em><span style="font-size: 8pt;">(OSRAM &amp; Rotation)</span></em> besetzt.</p>
@@ -426,25 +440,6 @@ Als „Turniervater“ war <strong>Gerhard</strong> natürlich vor Ort!</p>
 <span class="comments-link"><a href="https://www.narva-schach.de/wordpress/2026/09/18/bmm-und-bfl-starten-2/#respond">Schreib einen Kommentar</a></span>
 </div><!-- .entry-utility -->
 </div> #post-15155 
-<div class="post-15149 post type-post status-publish format-standard hentry category-krt" id="post-15149">
-<h2 class="entry-title"><a href="https://www.narva-schach.de/wordpress/2026/09/17/24-kurt-richter-gedenkturnier-2026/" rel="bookmark">24. Kurt-Richter-Gedenkturnier 2026</a></h2>
-<div class="entry-meta">
-<span class="meta-prep meta-prep-author">Publiziert am</span> <a href="https://www.narva-schach.de/wordpress/2026/09/17/24-kurt-richter-gedenkturnier-2026/" rel="bookmark" title="12:38"><span class="entry-date">17. September 2026</span></a> <span class="meta-sep">von</span> <span class="author vcard"><a class="url fn n" href="https://www.narva-schach.de/wordpress/author/narva-webmaster/" title="Alle Beiträge von Thomas Mothes (Vorsitzender) anzeigen">Thomas Mothes (Vorsitzender)</a></span> </div><!-- .entry-meta -->
-<div class="entry-content">
-<p><strong>Acht Runden, zwei Bedenkzeiten, ein Turnier</strong></p>
-<p>Vom <strong>30. Oktober bis 1. November 2026</strong> findet unter der <strong>Schirmherrschaft von Gerhard Mietzelfeldt</strong> das traditionsreiche <strong>Kurt-Richter-Gedenkturnier</strong> statt. Die Gastgeber sind dieses mal die TSG Oberschöneweide und der SSV Rotation Berlin und sie laden in das Rathaus Mitte, zu drei Runden Schnellschach am Freitag-Abend sowie zu fünf längeren Partien am Samstag und Sonntag, ein. In der Ausschreibung findet ihr alle wichtigen Informationen sowie den Anmeldelink.</p>
-<p>Die Bedenkzeit am Samstag und Sonntag wurde deutlich verkürzt <em>(45 min je Spieler zzgl. 30 sec je Zug)</em>, am Samstag werden dafür 3 Partien gespielt, um sich den geänderten Gegebenheiten anzupassen.</p>
-<p>Dass das Turnier dieses Jahr ohne Beteiligung von NARVA durchgeführt wird, liegt an der kurzen Vorbereitungszeit und es sonst ausgefallen wäre. Für 2027 hoffen wir, dass wir es wieder selbst hinbekommen.</p>
-<p><a href="https://www.berlinerschachverband.de/files/vereine/rotation/KRT2026-Ausschreibungfinal.pdf" rel="noopener" target="_blank">Ausschreibung</a></p>
-<p><a href="https://www.narva-schach.de/wordpress/wp-content/uploads/2026/09/KRT2026_slider-510beb54.jpg"><img alt="" class="aligncenter wp-image-15150 size-full" decoding="async" height="257" loading="lazy" sizes="auto, (max-width: 495px) 100vw, 495px" src="https://www.narva-schach.de/wordpress/wp-content/uploads/2026/09/KRT2026_slider-510beb54.jpg" srcset="https://www.narva-schach.de/wordpress/wp-content/uploads/2026/09/KRT2026_slider-510beb54.jpg 495w, https://www.narva-schach.de/wordpress/wp-content/uploads/2026/09/KRT2026_slider-510beb54-300x156.jpg 300w" width="495"/></a></p>
-</div><!-- .entry-content -->
-<div class="entry-utility">
-<span class="cat-links">
-<span class="entry-utility-prep entry-utility-prep-cat-links">Veröffentlicht unter</span> <a href="https://www.narva-schach.de/wordpress/category/krt/" rel="category tag">KRT</a> </span>
-<span class="meta-sep">|</span>
-<span class="comments-link"><a href="https://www.narva-schach.de/wordpress/2026/09/17/24-kurt-richter-gedenkturnier-2026/#respond">Schreib einen Kommentar</a></span>
-</div><!-- .entry-utility -->
-</div> #post-15149 
 <div class="navigation" id="nav-below">
 <div class="nav-previous"><a href="https://www.narva-schach.de/wordpress/news-2/page/2/"><span class="meta-nav">←</span> Ältere Beiträge</a></div>
 <div class="nav-next"></div>
