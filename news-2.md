@@ -137,7 +137,7 @@ Trotz regelmäßigen Backgammon spielen war seine Bilanz in den letzten 15 Jahre
 <span class="cat-links">
 <span class="entry-utility-prep entry-utility-prep-cat-links">Veröffentlicht unter</span> <a href="https://www.narva-schach.de/wordpress/category/intern/" rel="category tag">Intern</a> </span>
 <span class="meta-sep">|</span>
-<span class="comments-link"><a href="https://www.narva-schach.de/wordpress/2026/12/15/im-16-versuch-eine-6/#respond">Schreib einen Kommentar</a></span>
+<span class="comments-link"><a href="https://www.narva-schach.de/wordpress/2026/12/15/im-16-versuch-eine-6/#comments">Ein Kommentar</a></span>
 </div><!-- .entry-utility -->
 </div> #post-15429 
 <div class="post-15374 post type-post status-publish format-standard hentry category-bmm" id="post-15374">
