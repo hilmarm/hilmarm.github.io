@@ -212,7 +212,7 @@ parent_title: Turniere
 <!-- Powered by WPtouch: 4.3.63 --><script id="dtgs_nonce_frontend-js" src="https://www.narva-schach.de/wordpress/wp-content/plugins/data-tables-generator-by-supsystic/app/assets/js/dtgsnonce.js?ver=0.01" type="text/javascript"></script>
 <script id="dtgs_nonce_frontend-js-after" type="text/javascript">
 /* <![CDATA[ */
-var DTGS_NONCE_FRONTEND = "c87c28fc6f"
+var DTGS_NONCE_FRONTEND = "a678f6fd14"
 /* ]]> */
 </script>
 <script id="wp-hooks-js" src="https://www.narva-schach.de/wordpress/wp-includes/js/dist/hooks.min.js?ver=4d63a3d491d11ffd8ac6" type="text/javascript"></script>
