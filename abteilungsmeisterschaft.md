@@ -144,7 +144,7 @@ parent_title: Turniere
 
 <li id="custom_html-9" class="widget_text widget-container widget_custom_html"><h3 class="widget-title">Termine</h3><div class="textwidget custom-html-widget">- <a href="https://www.narva-schach.de/wordpress/termine/bmm-termine/"><b>Termine BMM 2026/27</b></a><br>
 - <a href="https://www.narva-schach.de/wordpress/termine/bfl-termine/"><b>Termine BFL 2026/27</b></a><br>
-- <a href="https://www.narva-schach.de/wordpress/termine/"><b>Terminplan intern</b></a> <br>
+- <a href="https://www.narva-schach.de/wordpress/termine/"><b>Terminplan intern 2027</b></a> <br>
 - <a href="https://www.narva-schach.de/wordpress/termine/kalender/"><b>Termine im Google-Kalender</b></a></div></li><li id="nav_menu-7" class="widget-container widget_nav_menu"><h3 class="widget-title">Mitgliederbereich</h3><div class="menu-intern-container"><ul id="menu-intern" class="menu"><li id="menu-item-2725" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-2725"><a href="https://www.narva-schach.de/wordpress/intern/">Mitgliederbereich</a></li>
 <li id="menu-item-6460" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6460"><a href="https://teams.narva-schach.de/">Aufstellungen Mannschaften</a></li>
 <li id="menu-item-4283" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-4283"><a href="https://www.narva-schach.de/wordpress/category/partien/">Partien</a></li>
@@ -212,7 +212,7 @@ parent_title: Turniere
 <!-- Powered by WPtouch: 4.3.63 --><script id="dtgs_nonce_frontend-js" src="https://www.narva-schach.de/wordpress/wp-content/plugins/data-tables-generator-by-supsystic/app/assets/js/dtgsnonce.js?ver=0.01" type="text/javascript"></script>
 <script id="dtgs_nonce_frontend-js-after" type="text/javascript">
 /* <![CDATA[ */
-var DTGS_NONCE_FRONTEND = "87ee8daf55"
+var DTGS_NONCE_FRONTEND = "72f35fc408"
 /* ]]> */
 </script>
 <script id="wp-hooks-js" src="https://www.narva-schach.de/wordpress/wp-includes/js/dist/hooks.min.js?ver=4d63a3d491d11ffd8ac6" type="text/javascript"></script>

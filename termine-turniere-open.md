@@ -23,26 +23,6 @@ parent_title: Termine
 </thead>
 <tbody>
 <tr style="height: 24px;">
-<td style="height: 24px;"><a href="https://www.dsam-cup.de/bonn/" rel="noopener" target="_blank">DSAM Bonn</a></td>
-<td style="height: 24px;">17.12.-20.12.2026</td>
-<td style="height: 24px;">Jonatan, Oliver, Jan-Hendrik</td>
-</tr>
-<tr style="height: 24px;">
-<td style="height: 24px;"><a href="https://www.zitaschach.de/weihnachts-festival-2026/" rel="noopener" target="_blank">9. Spandauer Weihnachts-Rapid</a></td>
-<td style="height: 24px;">23.12.2026</td>
-<td style="height: 24px;"></td>
-</tr>
-<tr style="height: 24px;">
-<td style="height: 24px;"><a href="https://www.zitaschach.de/weihnachts-festival-2026/" rel="noopener" target="_blank">9. Spandauer Weihnachtsopen</a></td>
-<td style="height: 24px;">27.12.-30.12.2026</td>
-<td style="height: 24px;"></td>
-</tr>
-<tr style="height: 24px;">
-<td style="height: 24px;"><a href="https://www.zitaschach.de/weihnachts-festival-2026/" rel="noopener" target="_blank">9. Spandauer Weihnachts-Blitz</a></td>
-<td style="height: 24px;">30.12.2026</td>
-<td style="height: 24px;"></td>
-</tr>
-<tr style="height: 24px;">
 <td style="height: 24px;"><a href="https://www.dsam-cup.de/berlin/" rel="noopener" target="_blank">DSAM Berlin</a></td>
 <td style="height: 24px;">07.01.-10.01.2027</td>
 <td style="height: 24px;">Mert, Jonatan, Lukas, Michael, Franz, Maxim, Gerhard, Jan-Hendrik</td>
