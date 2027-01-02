@@ -19,7 +19,7 @@ navs:
 <p><a href="https://www.narva-schach.de/wordpress/wp-content/uploads/2026/12/Pokal-2027.pdf">Pokal</a></p>
 <p><a href="https://www.narva-schach.de/wordpress/wp-content/uploads/2026/12/Blitzschach-2027.pdf">Blitzschach</a></p>
 <p><a href="https://www.narva-schach.de/wordpress/wp-content/uploads/2026/12/Schnellschachmeisterschaft-2027.pdf">Schnellschachmeisterschaft</a></p>
-<p><a href="http://www.narva-schach.de/wordpress/wp-content/uploads/2020/01/Turnierordnung.pdf">Turnierordnung</a></p>
+<p><a href="https://jschenk1.github.io/narva/Turnierordnung.pdf">Turnierordnung</a></p>
 <h1>Beitragsordnung / Beitrittsformular / Satzung / FIDE Regeln</h1>
 <p>ab 01.01.2025 gilt die neue Beitragsordnung: <a href="https://www.narva-schach.de/wordpress/wp-content/uploads/2024/06/Beitragsordnung-2025.pdf" rel="noopener" target="_blank">Beitragsordnung_2025</a></p>
 <p><strong>Beitragssätze ab 01.01.2025:</strong><br/>
